@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игра "Поиск предметов"</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="game-container">
+        <div id="scene">
+            <img id="room-background" src="assets/background.jpeg" alt="Комната">
+           
+            <div id="item-key" class="game-item" data-name="Ключ" data-found="false">
+                <img src="assets/key.png" alt="Ключ">
+            </div>
+            
+            <div id="item-book" class="game-item" data-name="Книга" data-found="false">
+                <img src="assets/book.png" alt="Книга">
+            </div>
+           
+            <div id="item-cup" class="game-item" data-name="Чашка" data-found="false">
+                <img src="assets/coffe.png" alt="Чашка">
+            </div>
+        </div>
+        
+        <div id="dark-overlay"></div>
+        
+        <div id="ui-panel">
+            <div id="header">
+                <h1>Ур. 1 Комната в темноте</h1>
+                <p>Найдено: <span id="found-count">0</span> / <span id="total-count"></span></p>
+            </div>
+            
+            <div id="search-list-container">
+                <h2>Список предметов:</h2>
+                <ul id="target-list">
+                </ul>
+            </div>
+            
+            <p id="message"></p>
+        </div>
+
+        <div id="cursor-tracker"></div>
+
+    </div>
+    
+    <audio id="item-found-sound" src="assets/Фанфары - Отбивка 7 секунд.mp3" preload="auto"></audio> 
+
+    <script src="script.js"></script>
+</body>
+</html>
